@@ -24,3 +24,7 @@ pnpm-debug.log*
 .idea/
 .env.local
 .env.*.local
+
+.wrangler/
+worker-configuration.d.ts
+.cloudflare/
